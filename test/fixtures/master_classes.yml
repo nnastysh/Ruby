@@ -1,0 +1,21 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  events_id: 1
+  cities_id: 1
+  categories_of_visitors_id: 1
+  types_mk_id: 1
+  formats_id: 1
+  holding_time_id: 1
+  prices_id: 1
+  languages_id: 1
+
+two:
+  events_id: 1
+  cities_id: 1
+  categories_of_visitors_id: 1
+  types_mk_id: 1
+  formats_id: 1
+  holding_time_id: 1
+  prices_id: 1
+  languages_id: 1

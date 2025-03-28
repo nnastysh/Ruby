@@ -1,0 +1,9 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  id_clients_set_group: 1
+  group_name: MyString
+
+two:
+  id_clients_set_group: 1
+  group_name: MyString
